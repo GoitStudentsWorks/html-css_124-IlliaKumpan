@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/project-web-group-10/",
+    "build": "vite build --base=/html-css_124-IlliaKumpan/",
     "preview": "vite preview"
   },
   "devDependencies": {
